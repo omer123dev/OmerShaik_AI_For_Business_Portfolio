@@ -43,3 +43,16 @@ Project 1 is provided as the original Word report with graphs, screenshots and d
 
 ## Course resources and attribution<br>
 Projects 2, 3 and 5 retain references to Aurélien Géron's [Hands-On Machine Learning, third edition, companion notebooks](https://github.com/ageron/handson-ml3). These are course exercises and adaptations, not claims of wholly original implementations. Project 5 also references the [scikit-learn manifold learning example](https://scikit-learn.org/stable/auto_examples/manifold/plot_lle_digits.html). Project 7 references the [SMS Spam Collection dataset](https://huggingface.co/datasets/ucirvine/sms_spam). Original source references and saved outputs are preserved in the supplied notebooks.<br>
+
+## Supplementary GitHub access copies<br>
+The Google Drive folder above is the primary assignment submission collection. The following copies are also stored in this repository for convenient access:<br>
+[Project 1 – Word report](projects/Project_1_Machine_Learning_Review.docx)<br>
+[Project 2 – Classification](projects/Project_2_Classification.ipynb)<br>
+[Project 3 – Support Vector Machines](projects/Project_3_Support_Vector_Machines.ipynb)<br>
+[Project 4 – Decision Trees](projects/Project_4_Decision_Trees.ipynb)<br>
+[Project 7 – Natural Language Processing](projects/Project_7_Natural_Language_Processing.ipynb)<br>
+Projects 5 and 6 are available through the individual Google Drive notebook links above.<br>
+
+### Project 3 reproducibility check<br>
+[Re-executed SVM notebook](verification/Project_3_Support_Vector_Machines_Rechecked.ipynb)<br>
+The original SVM notebook was rerun in a separate verification copy using scikit-learn 1.8.0. All 19 code cells completed without execution errors. The tuned model achieved 99.26% mean cross-validation accuracy and 97.78% held-out test accuracy in this rerun. Expected convergence warnings occur in the deliberately unscaled baseline experiment. The original notebook remains unchanged. Generative AI also assisted with this verification and portfolio publishing.<br>
