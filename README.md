@@ -31,3 +31,15 @@ Project 7 Chapter 16: Natural Language Processing<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1tWIGvmamZVuAQw8r7883cQCmwltD6vtd)<br>
 
 Project 1 is provided as the original Word report with graphs, screenshots and documented results; its original executable notebook is unavailable. Projects 2–7 are provided as original Jupyter notebooks.<br>
+
+### Individual project files<br>
+[Project 1 – Original Machine Learning Review report (Word)](https://docs.google.com/document/d/1zvto7hfUYUcTrHa1FBCQHd5QOKB87tAH/edit)<br>
+[Project 2 – Classification](https://colab.research.google.com/drive/1BCKOca96DMlfwF3edUIbXgmVw9OJyHjJ)<br>
+[Project 3 – Support Vector Machines](https://colab.research.google.com/drive/1bC29heY9htf641TqKkx4ClRlB8vr3GE7)<br>
+[Project 4 – Decision Trees](https://colab.research.google.com/drive/1SUveKxaBG2orPQkbqAaZpWR9SG-PoiZ2)<br>
+[Project 5 – Dimensionality Reduction](https://colab.research.google.com/drive/1K-peUKuFQXBE4fat1i6POV9C6hLEvek)<br>
+[Project 6 – Artificial Neural Networks](https://colab.research.google.com/drive/1tY7nZ4webdDLIhN4egH9TltjHi7hpGS7)<br>
+[Project 7 – Natural Language Processing](https://colab.research.google.com/drive/1gH9ZBN8SWUm4jzeTVAP-500TXu1Ci4oN)<br>
+
+## Course resources and attribution<br>
+Projects 2, 3 and 5 retain references to Aurélien Géron's [Hands-On Machine Learning, third edition, companion notebooks](https://github.com/ageron/handson-ml3). These are course exercises and adaptations, not claims of wholly original implementations. Project 5 also references the [scikit-learn manifold learning example](https://scikit-learn.org/stable/auto_examples/manifold/plot_lle_digits.html). Project 7 references the [SMS Spam Collection dataset](https://huggingface.co/datasets/ucirvine/sms_spam). Original source references and saved outputs are preserved in the supplied notebooks.<br>
