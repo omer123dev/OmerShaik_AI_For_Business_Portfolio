@@ -37,7 +37,7 @@ Project 1 is provided as the original Word report with graphs, screenshots and d
 [Project 2 – Classification](https://colab.research.google.com/drive/1BCKOca96DMlfwF3edUIbXgmVw9OJyHjJ)<br>
 [Project 3 – Support Vector Machines](https://colab.research.google.com/drive/1bC29heY9htf641TqKkx4ClRlB8vr3GE7)<br>
 [Project 4 – Decision Trees](https://colab.research.google.com/drive/1SUveKxaBG2orPQkbqAaZpWR9SG-PoiZ2)<br>
-[Project 5 – Dimensionality Reduction](https://colab.research.google.com/drive/1K-peUKuFQXBE4fat1i6POV9C6hLEvek)<br>
+[Project 5 – Dimensionality Reduction](https://colab.research.google.com/drive/1K-peUKuFQXBE4Pfat1i6POV9C6hLEvek)<br>
 [Project 6 – Artificial Neural Networks](https://colab.research.google.com/drive/1tY7nZ4webdDLIhN4egH9TltjHi7hpGS7)<br>
 [Project 7 – Natural Language Processing](https://colab.research.google.com/drive/1gH9ZBN8SWUm4jzeTVAP-500TXu1Ci4oN)<br>
 
