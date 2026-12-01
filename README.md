@@ -1,2 +1,33 @@
-# OmerShaik_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
+# Applied AI Solutions for Business and Technology<br>
+**Omer Shaik**<br>
+SBU Worldwide Campus<br>
+
+## Reflection section<br>
+**What I learned across all modules**<br>
+This portfolio brings together seven projects that cover the machine learning workflow, from understanding and preparing data to selecting models, evaluating performance and communicating results. The Machine Learning Review project uses California Housing data to explore regression and model tuning. The remaining projects cover classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks and natural language processing. Together, these topics illustrate how different algorithms address different types of prediction and analysis problems.<br>
+
+**Skills developed**<br>
+The projects demonstrate Python and Jupyter/Google Colab workflows, data exploration, preprocessing, visualization, feature engineering, supervised learning, cross-validation, model evaluation and hyperparameter tuning. They also cover dimensionality reduction, neural network modeling and text classification. Comparing models and examining their limitations are important parts of selecting an appropriate solution rather than relying on a single metric.<br>
+
+**Preparation for real-world machine learning tasks**<br>
+These techniques can support business applications such as property value estimation, customer classification, decision support, simplifying high-dimensional data and filtering unwanted messages. In practical settings, data quality, appropriate validation, interpretability, privacy and monitoring are essential alongside predictive performance.<br>
+
+**Project highlights**<br>
+Project 1 documents California Housing analysis, geographic visualization, regression and Random Forest tuning. Its report records a best displayed mean cross-validation RMSE of 42,107 for RandomizedSearchCV. This is a reported validation result, not a new independent test-set result. Project 7 illustrates how natural language processing can be applied to message classification. These projects show the breadth of the portfolio across structured and text data.<br>
+
+## AI Statement<br>
+Generative AI (ChatGPT) was used to assist with organizing the supplied coursework, reviewing project documentation, summarizing the technical topics, drafting this reflection and formatting the portfolio README. The original report and six existing notebooks are retained as the project evidence; AI-generated summaries do not replace their actual code or saved results. The portfolio does not claim that the experiments were rerun during its preparation. AI assistance should be reviewed for accuracy, and any additional use of AI during the original assignments should be disclosed by the student.<br>
+
+## Projects completed in this course:<br>
+Project 1 Chapter 1: Machine Learning Review<br>
+Project 2 Chapter 3: Classification<br>
+Project 3 Chapter 5: Support Vector Machines<br>
+Project 4 Chapter 6: Decision Trees<br>
+Project 5 Chapter 8: Dimensionality Reduction<br>
+Project 6 Chapter 10: Artificial Neural Networks<br>
+Project 7 Chapter 16: Natural Language Processing<br>
+
+## Link to the Project Notebooks:<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1tWIGvmamZVuAQw8r7883cQCmwltD6vtd)<br>
+
+Project 1 is provided as the original Word report with graphs, screenshots and documented results; its original executable notebook is unavailable. Projects 2–7 are provided as original Jupyter notebooks.<br>
