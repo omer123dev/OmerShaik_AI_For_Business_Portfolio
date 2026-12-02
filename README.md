@@ -16,7 +16,7 @@ These techniques can support business applications such as property value estima
 Project 1 documents California Housing analysis, geographic visualization, regression and Random Forest tuning. Its report records a best displayed mean cross-validation RMSE of 42,107 for RandomizedSearchCV. This is a reported validation result, not a new independent test-set result. Project 7 illustrates how natural language processing can be applied to message classification. These projects show the breadth of the portfolio across structured and text data.<br>
 
 ## AI Statement<br>
-Generative AI (ChatGPT) was used to assist with organizing the supplied coursework, reviewing project documentation, summarizing the technical topics, drafting this reflection and formatting the portfolio README. The original report and six existing notebooks are retained as the project evidence; AI-generated summaries do not replace their actual code or saved results. The portfolio does not claim that the experiments were rerun during its preparation. AI assistance should be reviewed for accuracy, and any additional use of AI during the original assignments should be disclosed by the student.<br>
+Generative AI (ChatGPT) was used to assist with organizing the supplied coursework, reviewing project documentation, summarizing the technical topics, drafting this reflection and formatting the portfolio README. The original report and six existing notebooks are retained as project evidence, with an additional supplied Project 1 notebook linked below; AI-generated summaries do not replace their actual code or saved results. The portfolio does not claim that the experiments were rerun during its preparation. AI assistance should be reviewed for accuracy, and any additional use of AI during the original assignments should be disclosed by the student.<br>
 
 ## Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
@@ -30,9 +30,10 @@ Project 7 Chapter 16: Natural Language Processing<br>
 ## Link to the Project Notebooks:<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1tWIGvmamZVuAQw8r7883cQCmwltD6vtd)<br>
 
-Project 1 is provided as the original Word report with graphs, screenshots and documented results; its original executable notebook is unavailable. Projects 2–7 are provided as original Jupyter notebooks.<br>
+Project 1 includes the original Word report with graphs, screenshots and documented results, together with a separately supplied Chapter 2 Google Colab notebook. Projects 2–7 are provided as original Jupyter notebooks. The Project 1 notebook is linked separately from the main Drive folder; its saved results should be considered separately from those documented in the report.<br>
 
 ### Individual project files<br>
+[Project 1 – Machine Learning Review (Google Colab notebook)](https://colab.research.google.com/drive/1ZrUzOScB9ixoD00QpLVDRCsVtelRVaF9?usp=sharing)<br>
 [Project 1 – Original Machine Learning Review report (Word)](https://docs.google.com/document/d/1zvto7hfUYUcTrHa1FBCQHd5QOKB87tAH/edit)<br>
 [Project 2 – Classification](https://colab.research.google.com/drive/1BCKOca96DMlfwF3edUIbXgmVw9OJyHjJ)<br>
 [Project 3 – Support Vector Machines](https://colab.research.google.com/drive/1bC29heY9htf641TqKkx4ClRlB8vr3GE7)<br>
